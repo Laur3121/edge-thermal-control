@@ -1,0 +1,124 @@
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:89: UserWarning: Glyph 12375 (\N{HIRAGANA LETTER SI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(pad=0.2)
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:89: UserWarning: Glyph 12365 (\N{HIRAGANA LETTER KI}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(pad=0.2)
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:89: UserWarning: Glyph 12356 (\N{HIRAGANA LETTER I}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(pad=0.2)
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:89: UserWarning: Glyph 20516 (\N{CJK UNIFIED IDEOGRAPH-5024}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(pad=0.2)
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:89: UserWarning: Glyph 25552 (\N{CJK UNIFIED IDEOGRAPH-63D0}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(pad=0.2)
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:89: UserWarning: Glyph 26696 (\N{CJK UNIFIED IDEOGRAPH-6848}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(pad=0.2)
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:89: UserWarning: Glyph 12501 (\N{KATAKANA LETTER HU}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(pad=0.2)
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:89: UserWarning: Glyph 12449 (\N{KATAKANA LETTER SMALL A}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(pad=0.2)
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:89: UserWarning: Glyph 12531 (\N{KATAKANA LETTER N}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(pad=0.2)
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:89: UserWarning: Glyph 31292 (\N{CJK UNIFIED IDEOGRAPH-7A3C}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(pad=0.2)
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:89: UserWarning: Glyph 20685 (\N{CJK UNIFIED IDEOGRAPH-50CD}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(pad=0.2)
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:89: UserWarning: Glyph 29575 (\N{CJK UNIFIED IDEOGRAPH-7387}) missing from font(s) DejaVu Sans.
+  fig.tight_layout(pad=0.2)
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:90: UserWarning: Glyph 12375 (\N{HIRAGANA LETTER SI}) missing from font(s) DejaVu Sans.
+  fig.savefig(out / "fig_control.png", dpi=300)  # レジュメの図 thesis/figures/fig_res_fan.png は上書きしない
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:90: UserWarning: Glyph 12365 (\N{HIRAGANA LETTER KI}) missing from font(s) DejaVu Sans.
+  fig.savefig(out / "fig_control.png", dpi=300)  # レジュメの図 thesis/figures/fig_res_fan.png は上書きしない
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:90: UserWarning: Glyph 12356 (\N{HIRAGANA LETTER I}) missing from font(s) DejaVu Sans.
+  fig.savefig(out / "fig_control.png", dpi=300)  # レジュメの図 thesis/figures/fig_res_fan.png は上書きしない
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:90: UserWarning: Glyph 20516 (\N{CJK UNIFIED IDEOGRAPH-5024}) missing from font(s) DejaVu Sans.
+  fig.savefig(out / "fig_control.png", dpi=300)  # レジュメの図 thesis/figures/fig_res_fan.png は上書きしない
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:90: UserWarning: Glyph 25552 (\N{CJK UNIFIED IDEOGRAPH-63D0}) missing from font(s) DejaVu Sans.
+  fig.savefig(out / "fig_control.png", dpi=300)  # レジュメの図 thesis/figures/fig_res_fan.png は上書きしない
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:90: UserWarning: Glyph 26696 (\N{CJK UNIFIED IDEOGRAPH-6848}) missing from font(s) DejaVu Sans.
+  fig.savefig(out / "fig_control.png", dpi=300)  # レジュメの図 thesis/figures/fig_res_fan.png は上書きしない
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:90: UserWarning: Glyph 12501 (\N{KATAKANA LETTER HU}) missing from font(s) DejaVu Sans.
+  fig.savefig(out / "fig_control.png", dpi=300)  # レジュメの図 thesis/figures/fig_res_fan.png は上書きしない
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:90: UserWarning: Glyph 12449 (\N{KATAKANA LETTER SMALL A}) missing from font(s) DejaVu Sans.
+  fig.savefig(out / "fig_control.png", dpi=300)  # レジュメの図 thesis/figures/fig_res_fan.png は上書きしない
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:90: UserWarning: Glyph 12531 (\N{KATAKANA LETTER N}) missing from font(s) DejaVu Sans.
+  fig.savefig(out / "fig_control.png", dpi=300)  # レジュメの図 thesis/figures/fig_res_fan.png は上書きしない
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:90: UserWarning: Glyph 31292 (\N{CJK UNIFIED IDEOGRAPH-7A3C}) missing from font(s) DejaVu Sans.
+  fig.savefig(out / "fig_control.png", dpi=300)  # レジュメの図 thesis/figures/fig_res_fan.png は上書きしない
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:90: UserWarning: Glyph 20685 (\N{CJK UNIFIED IDEOGRAPH-50CD}) missing from font(s) DejaVu Sans.
+  fig.savefig(out / "fig_control.png", dpi=300)  # レジュメの図 thesis/figures/fig_res_fan.png は上書きしない
+/home/laur/edge-thermal-control/scripts/analyze_box_control.py:90: UserWarning: Glyph 29575 (\N{CJK UNIFIED IDEOGRAPH-7387}) missing from font(s) DejaVu Sans.
+  fig.savefig(out / "fig_control.png", dpi=300)  # レジュメの図 thesis/figures/fig_res_fan.png は上書きしない
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+findfont: Font family 'Hiragino Sans' not found.
+# box_control 第 2 部(方式ごと、2 巡 × 8 台)
+        duty  duty_min  duty_max  over80_s  max_temp  failsafe_s  min_clock  clock_low_s  clock_loss_pct  clock_loss_max  switches     n
+cond                                                                                                                                    
+pr2    0.665     0.369     0.942  2335.007    86.185    1666.965    600.117     1648.967           1.476          12.226    27.125  16.0
+th70   0.655     0.459     0.912  3178.992    85.698    1873.981    600.117     1885.955           1.524          13.111    35.500  16.0
+pd3    0.641     0.517     0.793  3313.016    85.698    1947.971    600.117     1948.985           1.556          12.264    42.625  16.0
+pd6    0.659     0.590     0.797  2900.003    86.185    1855.007    600.117     1830.006           1.560          12.824    36.250  16.0
+pr10   0.592     0.392     0.787  3219.966    85.698    1899.978    600.117     1891.956           1.525          11.883    49.875  16.0
+pr0p5  0.689     0.407     0.949  1959.991    85.698    1538.991    600.117     1550.003           1.381          11.525    21.188  16.0
+
+巡ごとのファン稼働率(8 台の平均)
+round      1      2
+cond               
+pd3    0.650  0.632
+pd6    0.664  0.655
+pr0p5  0.697  0.681
+pr10   0.593  0.591
+pr2    0.702  0.628
+th70   0.680  0.631
