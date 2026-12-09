@@ -1,0 +1,17 @@
+raspi1: fan_steps=225 self a=0.892 b=3.35 e=-1.23 | H a=0.866 c=0.039 rho=0.995 e=-1.39
+raspi2: fan_steps=311 self a=0.958 b=1.69 e=-1.10 | H a=0.953 c=0.014 rho=0.990 e=-1.14
+raspi3: fan_steps=249 self a=0.891 b=2.60 e=-1.45 | H a=0.880 c=0.015 rho=0.500 e=-1.56
+raspi4: fan_steps=189 self a=0.961 b=1.89 e=-0.70 | H a=0.956 c=0.015 rho=0.995 e=-0.72
+raspi5: fan_steps=0 self a=0.956 b=1.58 e=0.00 | H a=0.942 c=0.015 rho=0.500 e=0.00
+raspi6: fan_steps=477 self a=0.944 b=2.10 e=-1.19 | H a=0.939 c=0.021 rho=0.995 e=-1.28
+raspi7: fan_steps=202 self a=0.897 b=3.36 e=-1.55 | H a=0.888 c=0.014 rho=0.930 e=-1.64
+raspi8: fan_steps=276 self a=0.920 b=2.73 e=-0.69 | H a=0.904 c=0.040 rho=0.995 e=-0.84
+ファンの定常の効き e/(1−a): [-11.4 -26.1 -13.4 -17.9 -21.1 -15.   -8.7] → 平均 -16.2
+raspi1: e=-1.23 c=0.039 qT=0.115 qT_H=0.108 fixed_margin=4.31 issues=[]
+raspi2: e=-1.10 c=0.014 qT=0.132 qT_H=0.131 fixed_margin=5.43 issues=[]
+raspi3: e=-1.45 c=0.015 qT=0.093 qT_H=0.091 fixed_margin=3.27 issues=[]
+raspi4: e=-0.70 c=0.015 qT=0.133 qT_H=0.133 fixed_margin=5.28 issues=[]
+raspi5: e=-0.71(平均から) c=0.015 qT=0.038 qT_H=0.037 fixed_margin=1.48 issues=[]
+raspi6: e=-1.19 c=0.021 qT=0.124 qT_H=0.123 fixed_margin=4.40 issues=[]
+raspi7: e=-1.55 c=0.014 qT=0.175 qT_H=0.173 fixed_margin=4.75 issues=[]
+raspi8: e=-0.69 c=0.040 qT=0.141 qT_H=0.136 fixed_margin=5.12 issues=[]
