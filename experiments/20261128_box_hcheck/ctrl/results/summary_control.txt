@@ -1,0 +1,9 @@
+# box_control 第 2 部(方式ごと、2 巡 × 8 台)
+           duty  duty_min  duty_max  over80_s  max_temp  failsafe_s  min_clock  clock_low_s  clock_loss_pct  clock_loss_max  switches    n
+cond                                                                                                                                      
+proposed  0.521       0.0     0.973   438.002    84.237     230.985   1580.344      218.982           0.608           3.832    15.625  8.0
+
+巡ごとのファン稼働率(8 台の平均)
+round         1
+cond           
+proposed  0.521
