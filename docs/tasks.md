@@ -44,6 +44,14 @@
 
 自動実行(12/9 夜):実験 B のやり直し(next10、20:08〜1 時ごろ)→ r5_fan_soak(6 時間、朝 7 時ごろまで)→ 煙突効果の縦置き(next11、レオが箱を外したら)
 
+**次のセッションへの引き継ぎ(12/10 朝にやること)**
+1. 状態:`ssh -o BatchMode=yes -o HostKeyAlias=192.168.0.50 laur@100.68.157.76 'tail -15 ~/edge-thermal-control/experiments/chain_20261126.log'`(Tailscale。家なら 192.168.0.50)
+2. 実験 B:`experiments/20261128_box_hcheck/{ident2,ctrl2}`・`*_run.log`・`*_watchdog.out`・`fit_params4.txt`・`check_params_box4.txt`・`judge_ctrl2.txt` と `scripts/control_params_box4.json` を Mac に rsync → `python3 scripts/judge_box_hcheck.py experiments/20261128_box_hcheck/ctrl2` → README の「結果」に、実行前の判定どおり書く
+3. r5:`experiments/20261209_r5_fan_soak/run*`・`judge.txt` を取り込み、README に判定を書く(「続いた」→ 本番で r5 を判定に戻す/「続かない」→ HAT の購入をお願いする)
+4. レオが「外した」と言ったら:`ssh ... 'echo "2026-12-10 HH:MM レオが箱を外した" > ~/edge-thermal-control/experiments/BOX_OFF'` → next11 が煙突効果の縦置きを始める(約 2.3 時間 + 落ち着き待ち)。箱の写真(正面・後ろ)ももらって記録
+5. 先生に見せる 1 枚(筋 + 日程 + B の結果)を用意。聞くこと:副査 2 人に論文をいつまでに・どう渡すか
+6. 12/11 の準備:サーキュレーターの応答・計測プログラムの影響の README(条件・判定・予想)、公開されているクラスタの CPU 使用率の記録を調べる(間隔・形式・大きさ)
+
 ## 11/20 の状況と新しい日程(経緯として残す)
 
 - 11/16〜19 は作業が止まっていた。**11/20 提出は見送り、レオが先生に謝って 11/23(月)中の提出をお願いする**(11/20、レオ判断)。11/20(金)〜23(月)の4日間はレオが丸々空いている
