@@ -325,9 +325,20 @@ class Runner:
                         self.event("fan", self.phase, role, d.fan)
 
     def heartbeat(self):
+        """ファンの指令を送り続ける(指令が途絶えるとノードは強制 ON)。負荷とファンの段階も 30 秒ごとに送り直す
+        (12/10 追加:Ubuntu の自動アップデートが朝 6 時ごろ etc-agent を再起動し、負荷が止まったまま戻らなかったため。
+        node_agent は同じ値なら何もしない)"""
+        n = 0
         while not self.stop.wait(HEARTBEAT_S):
             for role, v in self.applied.items():
                 self.send(role, "fan", v)
+            n += 1
+            if n * HEARTBEAT_S >= 30:
+                n = 0
+                for role, v in list(self.load.items()):
+                    self.send(role, "load", v)
+                for role, v in list(self.stage.items()):
+                    self.send(role, "fan/stage", v)
 
     def delay_sender(self):
         """fan_delay_s > 0 のとき、制御の指令を fan_delay_s 秒あとに送る(11/26 追加)。

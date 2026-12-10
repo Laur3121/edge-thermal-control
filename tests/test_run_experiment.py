@@ -43,7 +43,7 @@ def test_is_settled():
 def test_bundled_scenarios_are_valid():
     for path in (ROOT / "scripts" / "scenarios").glob("*.json"):
         sc = json.loads(path.read_text())
-        rx.check_roles(rx.expand_phases(sc["phases"]), {"A", "B", "C"})
+        rx.check_roles(rx.expand_phases(sc["phases"]), {"A", "B", "C"} | {f"r{i}" for i in range(1, 9)})
 
 
 def test_split_mode_overrides():

@@ -1,0 +1,73 @@
+{
+  "scenario": {
+    "name": "r5_fan_soak",
+    "description": "r5 の本体交換後、ファンの効きが続くかの確認。r5 と r7 に 2 コアの負荷をかけ続け、ファンを OFF 180 秒・ON 180 秒で 60 回くり返す(6 時間。12/9 夜に 15 時間から短縮)",
+    "settle": {
+      "window_s": 120,
+      "max_slope_c_per_min": 0.5,
+      "timeout_s": 600
+    },
+    "phases": [
+      {
+        "name": "warm",
+        "duration_s": 300,
+        "load": {
+          "r5": 2,
+          "r7": 2
+        },
+        "fan": {
+          "r5": 1,
+          "r7": 1
+        },
+        "fan_stage": {
+          "r5": 4,
+          "r7": 4
+        }
+      },
+      {
+        "repeat": 60,
+        "phases": [
+          {
+            "name": "off",
+            "duration_s": 180,
+            "fan": {
+              "r5": 0,
+              "r7": 0
+            }
+          },
+          {
+            "name": "on",
+            "duration_s": 180,
+            "fan": {
+              "r5": 1,
+              "r7": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "nodes": {
+    "r5": "raspi5",
+    "r7": "raspi7"
+  },
+  "args": {
+    "scenario": "scripts/scenarios/r5_fan_soak.json",
+    "nodes": [
+      "r5=raspi5",
+      "r7=raspi7"
+    ],
+    "out": "experiments/20261209_r5_fan_soak/run",
+    "broker": "localhost",
+    "port": 1883,
+    "topic_prefix": "etc",
+    "no_settle": false,
+    "no_collector": false,
+    "ambient": true,
+    "control_params": null,
+    "ambient_name": "ハブ２",
+    "ambient_default": 20.0,
+    "keep_agents": false,
+    "dry_run": false
+  }
+}
