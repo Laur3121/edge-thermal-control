@@ -1,0 +1,18 @@
+# experiments/20261210_chimney/vertical
+台ごとの上昇 [℃](休みの台、回ごと)
+group      L                 U            
+k          1     2     3     1     2     3
+host                                      
+raspi1  1.59  0.77  0.78   NaN   NaN   NaN
+raspi2  1.18  0.41  0.57   NaN   NaN   NaN
+raspi3  1.31  1.09  0.80   NaN   NaN   NaN
+raspi4  1.36  0.85  1.10   NaN   NaN   NaN
+raspi5   NaN   NaN   NaN -0.33 -0.03 -0.39
+raspi6   NaN   NaN   NaN -0.21 -0.02 -0.30
+raspi7   NaN   NaN   NaN -0.32 -0.12 -0.09
+raspi8   NaN   NaN   NaN -0.21  0.02 -0.19
+負荷の台の上昇の平均 [℃]: {'L': 18.52, 'U': 18.8}  最高温度: 83.3  室温の変化の範囲: -0.2 〜 0.0
+強制 ON(82℃)の記録の数(負荷の台、1 秒ごと): {'raspi1': 0, 'raspi2': 0, 'raspi3': 18, 'raspi4': 0, 'raspi5': 0, 'raspi6': 85, 'raspi7': 21, 'raspi8': 0}
+上の 4 台(下に負荷):{1: 1.36, 2: 0.78, 3: 0.81}  下の 4 台(上に負荷):{1: -0.27, 2: -0.04, 3: -0.24}
+A = 1.17℃、回ごとの差 {1: 1.63, 2: 0.82, 3: 1.05} → 上に昇る(煙突効果あり)
+
