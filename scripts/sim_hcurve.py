@@ -83,9 +83,10 @@ def fit_plant():
     return P
 
 
-def risk_p_from_ident():
-    """先読み 90 秒の間に負荷が 0.25 以上上がる割合(ident2 の負荷の表から。評価とは別のデータ)。"""
-    sc = json.loads((B / "ident2" / "config.json").read_text())["scenario"]
+def risk_p_from_ident(sc: dict | None = None):
+    """先読み 90 秒の間に負荷が 0.25 以上上がる割合(同定の負荷の表から。評価とは別のデータ)。"""
+    if sc is None:
+        sc = json.loads((B / "ident2" / "config.json").read_text())["scenario"]
     ph = expand_phases(sc["phases"])
     seq = {r: [] for r in ROLE}
     cur = {r: 0 for r in ROLE}

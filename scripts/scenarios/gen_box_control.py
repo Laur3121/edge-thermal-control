@@ -56,6 +56,9 @@ def cond_value(cond: str):
     m = re.fullmatch(r"pa(\d+(?:p\d+)?)", cond)
     if m:
         return f"proposed@alpha={m.group(1).replace('p', '.')}"
+    m = re.fullmatch(r"prn(\d+(?:p\d+)?)", cond)
+    if m:  # 負荷リスクの H なし版(12/10 追加、box_hcurve)
+        return f"proposed_risk@risk_eps={float(m.group(1).replace('p', '.')) / 100:g},risk_p={RISK_P['p']:g},use_h=0"
     m = re.fullmatch(r"pr(\d+(?:p\d+)?)", cond)
     if m:  # 負荷リスクの動的マージン、ε [%](11/28 追加)。risk_p は --risk-p で与える
         return f"proposed_risk@risk_eps={float(m.group(1).replace('p', '.')) / 100:g},risk_p={RISK_P['p']:g}"
