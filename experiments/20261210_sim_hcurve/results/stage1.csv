@@ -1,0 +1,4 @@
+cond,real_duty,sim_duty,real_over80,sim_over80,ratio,ok
+threshold,45.29,33.9,2088.0,1010,0.48,False
+pnoh,43.0,38.0,2026.0,372,0.18,False
+proposed,47.34,41.2,1667.0,395,0.24,False
