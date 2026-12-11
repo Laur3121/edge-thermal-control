@@ -1,0 +1,243 @@
+logging to experiments/20261211_meas_overhead/B1/raw/telemetry.csv
+[14:08:42] last seen  (none)
+[14:08:52] last seen  raspi1:4s raspi2:2s raspi3:0s
+[14:09:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s
+[14:09:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:09:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:09:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:09:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:09:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:10:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:10:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:10:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:10:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:10:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:10:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:11:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:11:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:11:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:11:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:11:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:11:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:12:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:12:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:12:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:12:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:12:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:12:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:13:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:13:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:13:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:13:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:13:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:13:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:14:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:14:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:14:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:14:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:14:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:14:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:15:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:15:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:15:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:15:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:15:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:15:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:16:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:16:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:16:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:16:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:16:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:16:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:17:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:17:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:17:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:17:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:17:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:17:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:18:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:18:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:18:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:18:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:18:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:18:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:19:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:19:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:19:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:19:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:19:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:19:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:20:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:20:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:20:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:20:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:20:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:20:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:21:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:21:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:21:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:21:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:21:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:21:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:22:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:22:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:22:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:22:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:22:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:22:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:23:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:23:12] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:23:22] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:23:32] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:23:42] last seen  raspi1:24s raspi2:22s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:23:52] last seen  raspi1:4s raspi2:2s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:24:02] last seen  raspi1:14s raspi2:12s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:24:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:24:22] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:24:32] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:24:42] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:24:52] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:25:02] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:25:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:25:22] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:25:32] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:25:42] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:25:52] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:26:02] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:26:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:26:22] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:26:32] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:26:42] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:26:52] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:27:02] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:27:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:27:22] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:27:32] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:27:42] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:27:52] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:28:02] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:28:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:28:22] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:28:32] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:28:42] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:28:52] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:29:02] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:29:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:29:22] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:29:32] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:29:42] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:29:52] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:30:02] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:30:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:30:22] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:30:32] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:30:42] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:30:52] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:31:02] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:31:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:31:22] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:31:32] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:31:42] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:31:52] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:32:02] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:32:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:32:22] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:32:32] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:32:42] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:32:52] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:33:02] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:33:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:33:22] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:33:32] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:33:42] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:33:52] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:34:02] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:34:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:34:22] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:34:32] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:34:42] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:34:52] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:35:02] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:35:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:35:22] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:35:32] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:35:42] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:35:52] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:36:02] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:36:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:36:22] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:36:32] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:36:42] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:36:52] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:37:02] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:37:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:37:22] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:37:32] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:37:42] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:37:52] last seen  raspi1:4s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:38:02] last seen  raspi1:14s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+[14:38:12] last seen  raspi1:24s raspi2:23s raspi3:20s raspi4:18s raspi5:16s raspi6:14s raspi7:12s raspi8:10s
+[14:38:22] last seen  raspi1:5s raspi2:3s raspi3:0s raspi4:28s raspi5:26s raspi6:24s raspi7:22s raspi8:20s
+[14:38:32] last seen  raspi1:15s raspi2:13s raspi3:10s raspi4:8s raspi5:6s raspi6:4s raspi7:2s raspi8:30s
+logging 4 meters to experiments/20261211_meas_overhead/B1/raw/ambient.csv
+meas_idle: 1 phases, 最長 30 分(待ち時間を除く)
+[14:08:32] start   meas_idle
+[14:08:32] load init r1 0
+[14:08:32] load init r2 0
+[14:08:32] load init r3 0
+[14:08:32] load init r4 0
+[14:08:32] load init r5 0
+[14:08:32] load init r6 0
+[14:08:32] load init r7 0
+[14:08:32] load init r8 0
+[14:08:32] fan init r1 0
+[14:08:32] fan init r2 0
+[14:08:32] fan init r3 0
+[14:08:32] fan init r4 0
+[14:08:32] fan init r5 0
+[14:08:32] fan init r6 0
+[14:08:32] fan init r7 0
+[14:08:32] fan init r8 0
+[14:08:32] phase_start idle
+[14:08:32] load idle r1 0
+[14:08:32] load idle r2 0
+[14:08:32] load idle r3 0
+[14:08:32] load idle r4 0
+[14:08:32] load idle r5 0
+[14:08:32] load idle r6 0
+[14:08:32] load idle r7 0
+[14:08:32] load idle r8 0
+[14:08:32] fan idle r1 0
+[14:08:32] fan idle r2 0
+[14:08:32] fan idle r3 0
+[14:08:32] fan idle r4 0
+[14:08:32] fan idle r5 0
+[14:08:32] fan idle r6 0
+[14:08:32] fan idle r7 0
+[14:08:32] fan idle r8 0
+[14:38:32] phase_end idle  time
+[14:38:32] load end r1 0
+[14:38:32] load end r2 0
+[14:38:32] load end r3 0
+[14:38:32] load end r4 0
+[14:38:32] load end r5 0
+[14:38:32] load end r6 0
+[14:38:32] load end r7 0
+[14:38:32] load end r8 0
+[14:38:32] fan end r1 0
+[14:38:32] fan end r2 0
+[14:38:32] fan end r3 0
+[14:38:32] fan end r4 0
+[14:38:32] fan end r5 0
+[14:38:32] fan end r6 0
+[14:38:32] fan end r7 0
+[14:38:32] fan end r8 0
+[14:38:32] end
+[14:38:48] agent_stop end r1 inactive
+[14:39:06] agent_stop end r2 failed
+[14:39:22] agent_stop end r3 inactive
+[14:39:40] agent_stop end r4 failed
+[14:39:56] agent_stop end r5 inactive
+[14:40:14] agent_stop end r6 failed
+[14:40:30] agent_stop end r7 inactive
+[14:40:48] agent_stop end r8 failed
