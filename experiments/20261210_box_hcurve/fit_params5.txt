@@ -1,0 +1,17 @@
+raspi1: fan_steps=227 self a=0.849 b=3.58 e=-1.65 | H a=0.838 c=0.203 rho=0.995 e=-1.67
+raspi2: fan_steps=192 self a=0.892 b=2.77 e=-1.55 | H a=0.888 c=0.052 rho=0.995 e=-1.55
+raspi3: fan_steps=250 self a=0.881 b=2.63 e=-1.67 | H a=0.880 c=-0.017 rho=0.500 e=-1.70
+raspi4: fan_steps=190 self a=0.880 b=2.99 e=-1.75 | H a=0.858 c=0.131 rho=0.990 e=-1.85
+raspi5: fan_steps=0 self a=0.576 b=-27.57 e=0.00 | H a=0.447 c=0.091 rho=0.995 e=0.00
+raspi6: fan_steps=214 self a=0.913 b=2.79 e=-1.52 | H a=0.914 c=-0.032 rho=0.960 e=-1.49
+raspi7: fan_steps=203 self a=0.871 b=3.46 e=-1.60 | H a=0.867 c=0.019 rho=0.930 e=-1.62
+raspi8: fan_steps=276 self a=0.833 b=3.77 e=-1.70 | H a=0.830 c=0.043 rho=0.995 e=-1.70
+ファンの定常の効き e/(1−a): [-10.9 -14.3 -14.  -14.6 -17.4 -12.4 -10.2] → 平均 -13.4
+raspi1: e=-1.65 c=0.203 qT=0.384 qT_H=0.365 fixed_margin=7.07 issues=[]
+raspi2: e=-1.55 c=0.052 qT=0.308 qT_H=0.306 fixed_margin=7.18 issues=[]
+raspi3: e=-1.67 c=0.000 qT=0.323 qT_H=0.323 fixed_margin=6.62 issues=[]
+raspi4: e=-1.75 c=0.131 qT=0.428 qT_H=0.396 fixed_margin=9.41 issues=[]
+raspi5: e=-5.69(平均から) c=0.091 qT=0.000 qT_H=0.000 fixed_margin=0.69 issues=['b=-27.5655 <= 0(負荷で温度が下がることになる)', 'b=-29.7194 <= 0(負荷で温度が下がることになる)']
+raspi6: e=-1.52 c=0.000 qT=0.197 qT_H=0.197 fixed_margin=6.32 issues=[]
+raspi7: e=-1.60 c=0.019 qT=0.423 qT_H=0.420 fixed_margin=7.89 issues=[]
+raspi8: e=-1.70 c=0.043 qT=0.385 qT_H=0.383 fixed_margin=7.94 issues=[]

@@ -1,0 +1,10 @@
+scripts/control_params_box5.json を experiments/20261210_box_hcurve/ident の後半 40% で確認(30 秒先)
+  raspi1: 誤差 全体 1.87 ファン ON 1.62℃  OK
+  raspi2: 誤差 全体 1.71 ファン ON 1.84℃  OK
+  raspi3: 誤差 全体 2.60 ファン ON 2.49℃  OK
+  raspi4: 誤差 全体 2.51 ファン ON 2.40℃  OK
+  raspi5: 誤差 全体 0.76 ファン ON nan℃  OK
+  raspi6: 誤差 全体 1.56 ファン ON 2.05℃  OK
+  raspi7: 誤差 全体 2.05 ファン ON 2.36℃  OK
+  raspi8: 誤差 全体 1.91 ファン ON 2.12℃  OK
+結果: OK
