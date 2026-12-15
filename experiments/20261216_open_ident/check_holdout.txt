@@ -1,0 +1,10 @@
+scripts/control_params_open_1216.json を experiments/20261216_open_ident/run の後半 40% で確認(30 秒先)
+  raspi1: 誤差 全体 2.23 ファン ON 2.42℃  OK
+  raspi2: 誤差 全体 1.71 ファン ON 1.60℃  OK
+  raspi3: 誤差 全体 1.80 ファン ON 2.00℃  OK
+  raspi4: 誤差 全体 1.71 ファン ON 1.79℃  OK
+  raspi5: 誤差 全体 1.55 ファン ON 1.66℃  OK
+  raspi6: 誤差 全体 1.97 ファン ON 1.62℃  OK
+  raspi7: 誤差 全体 1.57 ファン ON 2.33℃  OK
+  raspi8: 誤差 全体 1.68 ファン ON 2.14℃  OK
+結果: OK
