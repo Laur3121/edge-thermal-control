@@ -1,0 +1,38 @@
+# experiments/20261215_circ_speed/retry_sp50
+kind     phase   host  failsafe  L_s  tau_s    T0     K  rmse
+circ circ_on#1 raspi1         0 30.0 190.53 67.90 16.82  0.58
+circ circ_on#1 raspi2         0 22.0 163.72 65.63 20.98  0.57
+circ circ_on#1 raspi3         0 23.0 151.76 68.79 23.55  0.55
+circ circ_on#1 raspi4         0 19.0 130.40 67.77 24.04  0.58
+circ circ_on#1 raspi5         0 19.0 130.40 63.12 20.69  0.55
+circ circ_on#1 raspi6         0 21.0 112.05 72.20 26.65  0.62
+circ circ_on#1 raspi7         0 11.0 130.40 70.05 25.88  0.67
+circ circ_on#1 raspi8         0 18.0 140.68 62.65 18.60  0.53
+circ circ_on#2 raspi1         0 34.0 190.53 63.81 13.30  0.54
+circ circ_on#2 raspi2         0 15.0 163.72 60.85 16.66  0.58
+circ circ_on#2 raspi3         0 24.0 140.68 63.48 18.27  0.57
+circ circ_on#2 raspi4         0 12.0 130.40 63.53 20.05  0.59
+circ circ_on#2 raspi5         0 23.0 130.40 57.36 15.32  0.58
+circ circ_on#2 raspi6         0 16.0 130.40 67.59 23.85  0.58
+circ circ_on#2 raspi7         0  7.0 140.68 65.02 22.11  0.67
+circ circ_on#2 raspi8         0 17.0 130.40 59.06 15.36  0.57
+
+強制 ON が入ってサーキュレーターの値から外したもの:0 個
+
+中央値
+       L_s   tau_s      K  rmse
+kind                           
+circ  19.0  135.54  20.37  0.58
+
+API の遅れ [s](送ってから返るまで)
+count    9.00
+mean     0.07
+std      0.01
+min      0.05
+25%      0.06
+50%      0.07
+75%      0.08
+max      0.08
+失敗した API の呼び出し:0 個
+
+判定:サーキュレーターの L の中央値 19 秒(n=16)→ 遅れの実例になる
