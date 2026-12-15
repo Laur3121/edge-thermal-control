@@ -1,0 +1,845 @@
+logging to experiments/20261211_circ_response/resp/raw/telemetry.csv
+[11:48:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:48:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:48:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:49:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:49:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:49:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:49:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:49:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:49:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:50:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:50:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:50:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:50:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:50:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:50:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:51:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:51:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:51:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:51:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:51:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:51:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:52:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:52:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:52:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:52:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:52:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:52:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:53:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:53:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:53:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:53:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:53:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:53:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:54:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:54:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:54:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:54:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:54:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:54:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:55:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:55:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:55:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:55:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:55:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:55:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:56:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:56:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:56:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:56:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:56:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:56:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:57:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:57:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:57:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:57:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:57:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:57:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:58:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:58:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:58:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:58:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:58:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:58:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:59:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:59:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:59:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:59:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:59:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[11:59:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:00:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:00:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:00:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:00:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:00:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:00:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:01:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:01:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:01:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:01:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:01:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:01:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:02:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:02:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:02:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:02:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:02:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:02:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:03:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:03:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:03:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:03:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:03:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:03:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:04:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:04:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:04:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:04:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:04:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:04:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:05:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:05:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:05:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:05:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:05:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:05:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:06:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:06:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:06:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:06:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:06:43] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:06:53] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:07:03] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:07:13] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:07:23] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:07:33] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:07:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:07:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:08:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:08:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:08:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:08:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:08:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:08:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:09:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:09:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:09:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:09:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:09:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:09:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:10:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:10:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:10:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:10:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:10:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:10:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:11:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:11:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:11:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:11:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:11:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:11:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:12:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:12:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:12:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:12:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:12:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:12:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:13:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:13:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:13:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:13:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:13:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:13:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:14:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:14:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:14:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:14:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:14:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:14:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:15:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:15:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:15:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:15:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:15:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:15:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:16:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:16:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:16:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:16:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:16:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:16:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:17:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:17:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:17:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:17:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:17:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:17:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:18:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:18:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:18:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:18:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:18:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:18:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:19:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:19:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:19:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:19:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:19:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:19:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:20:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:20:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:20:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:20:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:20:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:20:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:21:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:21:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:21:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:21:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:21:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:21:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:22:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:22:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:22:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:22:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:22:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:22:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:23:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:23:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:23:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:23:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:23:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:23:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:24:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:24:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:24:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:24:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:24:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:24:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:25:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:25:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:25:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:25:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:25:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:25:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:26:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:26:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:26:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:26:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:26:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:26:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:27:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:27:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:27:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:27:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:27:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:27:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:28:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:28:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:28:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:28:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:28:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:28:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:29:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:29:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:29:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:29:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:29:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:29:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:30:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:30:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:30:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:30:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:30:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:30:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:31:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:31:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:31:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:31:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:31:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:31:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:32:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:32:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:32:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:32:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:32:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:32:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:33:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:33:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:33:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:33:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:33:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:33:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:34:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:34:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:34:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:34:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:34:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:34:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:35:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:35:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:35:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:35:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:35:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:-0s raspi6:0s raspi7:0s raspi8:1s
+[12:35:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:36:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:36:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:36:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:36:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:36:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:1s raspi6:0s raspi7:0s raspi8:1s
+[12:36:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:37:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:37:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:37:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:37:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:37:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:37:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:38:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:38:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:38:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:38:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:38:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:38:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:39:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:39:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:39:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:39:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:39:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:39:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:40:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:40:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:40:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:40:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:40:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:40:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:41:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:41:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:41:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:41:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:41:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:41:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:42:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:42:14] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:42:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:42:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:42:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:42:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:43:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:43:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:43:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:43:34] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:43:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:43:54] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:44:04] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:44:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:44:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:44:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:44:44] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:44:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:45:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:45:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:45:24] last seen  raspi1:0s raspi2:1s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:45:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:45:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:45:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:46:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:46:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:46:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:46:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:46:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:46:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:47:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:47:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:47:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:47:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:47:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:47:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:48:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:48:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:48:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:48:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:48:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:48:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:49:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:49:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:49:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:49:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:49:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:49:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:50:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:50:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:50:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:50:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:50:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:50:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:51:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:51:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:51:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:51:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:51:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:51:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:52:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:52:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:52:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:52:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:52:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:52:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:53:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:53:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:53:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:53:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:53:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:53:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:54:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:54:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:54:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:54:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:54:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:54:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:55:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:55:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:55:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:55:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:55:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:55:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:56:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:56:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:56:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:56:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:56:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:56:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:57:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:57:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:57:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:57:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:57:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:57:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:58:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:58:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:58:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:58:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:58:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:58:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:59:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:59:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:59:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:59:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:59:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[12:59:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:00:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:00:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:00:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:00:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:00:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:00:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:01:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:01:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:01:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:01:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:01:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:01:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:02:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:02:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:02:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:02:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:02:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:02:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:03:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:03:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:03:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:03:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:03:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:03:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:04:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:04:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:04:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:04:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:04:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:04:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:05:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:05:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:05:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:05:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:05:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:05:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:06:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:06:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:06:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:06:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:06:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:06:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:07:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:07:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:07:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:07:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:07:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:07:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:08:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:08:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:08:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:08:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:08:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:08:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:09:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:09:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:09:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:09:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:09:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:09:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:10:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:10:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:10:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:10:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:10:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:10:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:11:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:11:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:11:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:11:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:11:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:11:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:12:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:12:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:12:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:12:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:12:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:12:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:13:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:13:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:13:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:13:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:13:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:13:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:14:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:14:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:14:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:14:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:14:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:14:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:15:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:15:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:15:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:15:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:15:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:15:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:16:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:16:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:16:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:16:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:16:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:16:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:17:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:17:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:17:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:17:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:17:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:17:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:18:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:18:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:18:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:18:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:18:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:18:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:19:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:19:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:19:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:19:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:19:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:19:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:20:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:20:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:20:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:20:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:20:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:20:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:21:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:21:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:21:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:21:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:21:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:21:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:22:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:22:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:22:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:22:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:22:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:22:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:23:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:23:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:23:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:23:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:23:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:23:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:24:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:24:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:24:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:24:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:24:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:24:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:25:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:25:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:25:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:25:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:25:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:25:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:26:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:26:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:26:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:26:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:26:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:26:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:27:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:27:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:27:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:27:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:27:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:27:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:28:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:28:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:28:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:0s raspi7:0s raspi8:1s
+[13:28:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:28:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:28:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:29:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:29:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:29:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:29:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:29:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:29:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:30:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:30:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:30:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:30:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:30:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:30:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:31:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:31:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:31:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:31:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:31:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:31:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:32:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:32:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:32:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:32:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:32:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:32:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:33:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:33:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:33:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:33:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:33:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:33:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:34:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:34:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:34:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:34:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:34:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:34:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:35:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:35:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:35:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:35:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:35:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:35:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:36:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:36:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:36:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:36:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:36:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:36:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:37:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:37:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:37:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:37:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:37:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:37:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:38:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:38:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:38:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:38:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:38:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:38:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:39:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:39:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:39:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:39:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:39:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:39:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:40:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:40:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:40:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:40:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:40:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:40:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:41:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:41:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:41:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:41:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:41:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:41:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:42:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:42:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:42:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:42:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:42:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:42:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:43:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:43:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:43:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:43:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:43:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:43:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:44:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:44:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:44:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:44:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:44:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:44:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:45:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:45:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:45:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:45:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:45:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:45:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:46:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:46:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:46:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:46:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:46:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:46:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:47:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:47:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:47:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:47:34] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:47:44] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:47:54] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:48:04] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:48:14] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+[13:48:24] last seen  raspi1:0s raspi2:0s raspi3:1s raspi4:0s raspi5:0s raspi6:1s raspi7:0s raspi8:1s
+logging 4 meters to experiments/20261211_circ_response/resp/raw/ambient.csv
+[12:00:37] 防水温湿度計 2: The read operation timed out
+[12:00:47] 防水温湿度計 3: The read operation timed out
+circ_response: 11 phases, 最長 120 分(待ち時間を除く)
+[11:48:23] start   circ_response
+[11:48:23] load init r1 0
+[11:48:23] load init r2 0
+[11:48:23] load init r3 0
+[11:48:23] load init r4 0
+[11:48:23] load init r5 0
+[11:48:23] load init r6 0
+[11:48:23] load init r7 0
+[11:48:23] load init r8 0
+[11:48:23] fan init r1 0
+[11:48:23] fan init r2 0
+[11:48:23] fan init r3 0
+[11:48:23] fan init r4 0
+[11:48:23] fan init r5 0
+[11:48:23] fan init r6 0
+[11:48:23] fan init r7 0
+[11:48:23] fan init r8 0
+[11:48:23] phase_start warm
+[11:48:23] load warm r1 1
+[11:48:23] load warm r2 1
+[11:48:23] load warm r3 1
+[11:48:23] load warm r4 1
+[11:48:23] load warm r5 1
+[11:48:23] load warm r6 1
+[11:48:23] load warm r7 1
+[11:48:23] load warm r8 1
+[11:48:23] fan_stage warm r1 4
+[11:48:23] fan_stage warm r2 4
+[11:48:23] fan_stage warm r3 4
+[11:48:23] fan_stage warm r4 4
+[11:48:23] fan_stage warm r5 4
+[11:48:23] fan_stage warm r6 4
+[11:48:23] fan_stage warm r7 4
+[11:48:23] fan_stage warm r8 4
+[11:48:23] fan warm r1 0
+[11:48:23] fan warm r2 0
+[11:48:23] fan warm r3 0
+[11:48:23] fan warm r4 0
+[11:48:23] fan warm r5 0
+[11:48:23] fan warm r6 0
+[11:48:23] fan warm r7 0
+[11:48:23] fan warm r8 0
+[12:08:24] phase_end warm  time
+[12:08:24] phase_start circ_on#1
+[12:18:24] phase_end circ_on#1  time
+[12:18:24] phase_start circ_off#1
+[12:28:24] phase_end circ_off#1  time
+[12:28:24] phase_start circ_on#2
+[12:38:24] phase_end circ_on#2  time
+[12:38:24] phase_start circ_off#2
+[12:48:24] phase_end circ_off#2  time
+[12:48:24] phase_start circ_on#3
+[12:58:24] phase_end circ_on#3  time
+[12:58:24] phase_start circ_off#3
+[13:08:25] phase_end circ_off#3  time
+[13:08:25] phase_start hat_on#1
+[13:08:25] fan hat_on#1 r1 1
+[13:08:25] fan hat_on#1 r2 1
+[13:08:25] fan hat_on#1 r3 1
+[13:08:25] fan hat_on#1 r4 1
+[13:08:25] fan hat_on#1 r5 1
+[13:08:25] fan hat_on#1 r6 1
+[13:08:25] fan hat_on#1 r7 1
+[13:08:25] fan hat_on#1 r8 1
+[13:18:25] phase_end hat_on#1  time
+[13:18:25] phase_start hat_off#1
+[13:18:25] fan hat_off#1 r1 0
+[13:18:25] fan hat_off#1 r2 0
+[13:18:25] fan hat_off#1 r3 0
+[13:18:25] fan hat_off#1 r4 0
+[13:18:25] fan hat_off#1 r5 0
+[13:18:25] fan hat_off#1 r6 0
+[13:18:25] fan hat_off#1 r7 0
+[13:18:25] fan hat_off#1 r8 0
+[13:28:25] phase_end hat_off#1  time
+[13:28:25] phase_start hat_on#2
+[13:28:25] fan hat_on#2 r1 1
+[13:28:25] fan hat_on#2 r2 1
+[13:28:25] fan hat_on#2 r3 1
+[13:28:25] fan hat_on#2 r4 1
+[13:28:25] fan hat_on#2 r5 1
+[13:28:25] fan hat_on#2 r6 1
+[13:28:25] fan hat_on#2 r7 1
+[13:28:25] fan hat_on#2 r8 1
+[13:38:25] phase_end hat_on#2  time
+[13:38:25] phase_start hat_off#2
+[13:38:25] fan hat_off#2 r1 0
+[13:38:25] fan hat_off#2 r2 0
+[13:38:25] fan hat_off#2 r3 0
+[13:38:25] fan hat_off#2 r4 0
+[13:38:25] fan hat_off#2 r5 0
+[13:38:25] fan hat_off#2 r6 0
+[13:38:25] fan hat_off#2 r7 0
+[13:38:25] fan hat_off#2 r8 0
+[13:48:25] phase_end hat_off#2  time
+[13:48:25] load end r1 0
+[13:48:25] load end r2 0
+[13:48:25] load end r3 0
+[13:48:25] load end r4 0
+[13:48:25] load end r5 0
+[13:48:25] load end r6 0
+[13:48:25] load end r7 0
+[13:48:25] load end r8 0
+[13:48:25] fan end r1 0
+[13:48:25] fan end r2 0
+[13:48:25] fan end r3 0
+[13:48:25] fan end r4 0
+[13:48:25] fan end r5 0
+[13:48:25] fan end r6 0
+[13:48:25] fan end r7 0
+[13:48:25] fan end r8 0
+[13:48:25] end
+[13:48:29] agent_stop end r1 inactive
+[13:48:33] agent_stop end r2 inactive
+[13:48:36] agent_stop end r3 inactive
+[13:48:39] agent_stop end r4 inactive
+[13:48:44] agent_stop end r5 inactive
+[13:48:47] agent_stop end r6 inactive
+[13:48:51] agent_stop end r7 inactive
+[13:48:54] agent_stop end r8 inactive

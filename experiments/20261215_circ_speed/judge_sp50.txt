@@ -1,0 +1,14 @@
+# experiments/20261215_circ_speed/sp50
+Empty DataFrame
+Columns: []
+Index: []
+Traceback (most recent call last):
+  File "/home/laur/edge-thermal-control/scripts/judge_circ_response.py", line 93, in <module>
+    main(Path(sys.argv[1]))
+  File "/home/laur/edge-thermal-control/scripts/judge_circ_response.py", line 68, in main
+    c = df[(df.kind == "circ") & (df.failsafe == 0)]
+            ^^^^^^^
+  File "/home/laur/sotuken/venv/lib/python3.12/site-packages/pandas/core/generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'kind'

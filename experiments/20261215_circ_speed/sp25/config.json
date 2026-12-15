@@ -1,0 +1,90 @@
+{
+  "scenario": {
+    "name": "circ_speed",
+    "description": "サーキュレーターの風量を変えた応答(experiments/20261215_circ_speed)。8 台とも 1 コア・PoE+ HAT OFF で 15 分温めたあと、サーキュレーター ON/OFF 600 秒を 2 回。風量は circulator.py follow --speed で与える(1 回の実行で 1 つの風量)",
+    "phases": [
+      {
+        "name": "warm",
+        "duration_s": 900,
+        "load": {
+          "r1": 1,
+          "r2": 1,
+          "r3": 1,
+          "r4": 1,
+          "r5": 1,
+          "r6": 1,
+          "r7": 1,
+          "r8": 1
+        },
+        "fan": {
+          "r1": 0,
+          "r2": 0,
+          "r3": 0,
+          "r4": 0,
+          "r5": 0,
+          "r6": 0,
+          "r7": 0,
+          "r8": 0
+        },
+        "fan_stage": {
+          "r1": 4,
+          "r2": 4,
+          "r3": 4,
+          "r4": 4,
+          "r5": 4,
+          "r6": 4,
+          "r7": 4,
+          "r8": 4
+        }
+      },
+      {
+        "repeat": 2,
+        "phases": [
+          {
+            "name": "circ_on",
+            "duration_s": 600
+          },
+          {
+            "name": "circ_off",
+            "duration_s": 600
+          }
+        ]
+      }
+    ]
+  },
+  "nodes": {
+    "r1": "raspi1",
+    "r2": "raspi2",
+    "r3": "raspi3",
+    "r4": "raspi4",
+    "r5": "raspi5",
+    "r6": "raspi6",
+    "r7": "raspi7",
+    "r8": "raspi8"
+  },
+  "args": {
+    "scenario": "scripts/scenarios/circ_speed.json",
+    "nodes": [
+      "r1=raspi1",
+      "r2=raspi2",
+      "r3=raspi3",
+      "r4=raspi4",
+      "r5=raspi5",
+      "r6=raspi6",
+      "r7=raspi7",
+      "r8=raspi8"
+    ],
+    "out": "experiments/20261215_circ_speed/sp25",
+    "broker": "localhost",
+    "port": 1883,
+    "topic_prefix": "etc",
+    "no_settle": true,
+    "no_collector": false,
+    "ambient": true,
+    "control_params": null,
+    "ambient_name": "ハブ２",
+    "ambient_default": 20.0,
+    "keep_agents": false,
+    "dry_run": false
+  }
+}
