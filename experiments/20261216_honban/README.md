@@ -85,3 +85,5 @@ H の役(B2)は「予測の危ない外れを消す」で、制御の比較は b
 
 - シナリオ:`scripts/scenarios/honban_open_d17.json`(`gen_box_control.py --ctrl-only --conds th75 th70 proposed pr0p5 prn0p5 --seed 20261216 --random-load 2026112871 --trace scripts/scenarios/trace_replay_block.json --risk-p 0.074 --fan-delay 17`)、`honban_open_d0.json`(`--conds th75 pr0p5 --seed 202612160 --random-load 2026112871 --risk-p 0.049`)。パラメータ `control_params_open_1216.json`。自動実行 `scripts/next17_honban_open.sh`
 - **レオの予想(12/16 11:52、結果を見る前)**:「17 秒だとちょっと良くなると思う」(負荷リスクがしきい値より少し良くなる向き)
+- 12/16 11:51 open_d17 開始(エージェント起動し直し後)、落ち着き待ち約 15 分 → 12:06 基準区間 → 12:11 最初のブロック(c1_proposed)
+- 12:37 動作確認(Claude):c1_proposed の 10 区間すべてで、8 台の負荷(stress-ng のワーカー数)がシナリオどおり。ファンの指令は判断から 17.4〜17.9 秒後にノードで ON(fan_delay 17 秒 + 計測間隔)。クロック・スロットリングも記録できている(ソフトの温度制限のビットが立つ台あり。値は結果で集計する)。問題なし、そのまま続ける
