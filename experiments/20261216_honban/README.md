@@ -84,4 +84,4 @@ H の役(B2)は「予測の危ない外れを消す」で、制御の比較は b
 ## 実行の記録
 
 - シナリオ:`scripts/scenarios/honban_open_d17.json`(`gen_box_control.py --ctrl-only --conds th75 th70 proposed pr0p5 prn0p5 --seed 20261216 --random-load 2026112871 --trace scripts/scenarios/trace_replay_block.json --risk-p 0.074 --fan-delay 17`)、`honban_open_d0.json`(`--conds th75 pr0p5 --seed 202612160 --random-load 2026112871 --risk-p 0.049`)。パラメータ `control_params_open_1216.json`。自動実行 `scripts/next17_honban_open.sh`
-- レオの予想:なし(本人に聞いたが、出すかどうかは任意にした。出てきたら結果を見る前に追記する)
+- **レオの予想(12/16 11:52、結果を見る前)**:「17 秒だとちょっと良くなると思う」(負荷リスクがしきい値より少し良くなる向き)
