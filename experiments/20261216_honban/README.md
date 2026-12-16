@@ -40,7 +40,7 @@
 - 同定は本番と同じ日にする(11/28 の反省)。r5 は判定に戻す(12/10、r5_fan_soak)
 - 数値の予想(80℃ 超え・稼働の範囲)を実行前に書く
 
-## 設計の案(2026-12-16 05:50、Claude の下書き。レオの OK の後に固定)
+## 設計(2026-12-16 05:50 Claude の案 → **本人確認済み 11:50、レオ「全部 OK」。案 1(5 方式)で固定、ここから下は変えない**)
 
 決まっていること:囲いなしから(レオ 12/16 02:28)。同定は `20261216_open_ident` で OK(`control_params_open_1216.json`)。遅らせる秒数 17 秒(B2)。
 
@@ -80,3 +80,8 @@ H の役(B2)は「予測の危ない外れを消す」で、制御の比較は b
 - 囲いなしは 80℃ 近くまで上がりにくい(同定中の最高は 3 台だけ 81〜83℃)。80℃ 超えが小さいと比が不安定 → 合計 60 秒未満なら比を使わない(box_hcurve と同じ)
 - 各設定 2 巡だけ。巡ごとの差の最大 125 秒は囲いありの値で、囲いなしでは分からない
 - 長時間なので、室温が昼と夜で変わる → 室温を並べる。順番はランダムにして時刻の偏りを減らす
+
+## 実行の記録
+
+- シナリオ:`scripts/scenarios/honban_open_d17.json`(`gen_box_control.py --ctrl-only --conds th75 th70 proposed pr0p5 prn0p5 --seed 20261216 --random-load 2026112871 --trace scripts/scenarios/trace_replay_block.json --risk-p 0.074 --fan-delay 17`)、`honban_open_d0.json`(`--conds th75 pr0p5 --seed 202612160 --random-load 2026112871 --risk-p 0.049`)。パラメータ `control_params_open_1216.json`。自動実行 `scripts/next17_honban_open.sh`
+- レオの予想:なし(本人に聞いたが、出すかどうかは任意にした。出てきたら結果を見る前に追記する)
