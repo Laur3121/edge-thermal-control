@@ -89,6 +89,7 @@ def main():
     ap.add_argument("--trace", default=None, metavar="JSON",
                     help="ランダム負荷のブロックの後に、公開データの再生ブロック(gen_trace_replay.py の出力)を同じ方式で続ける。"
                          "ブロック名は c<k>_<方式>tr_s<i>(12/16 追加、本番)")
+    ap.add_argument("--rounds", type=int, default=ROUNDS, help="巡の数(12/17 追加)")
     ap.add_argument("--fan-delay", type=float, default=0.0,
                     help="ファンの指令を送るまでの遅れ [秒](11/26 夜追加。冷却の効きが遅い条件を実機で作る)")
     args = ap.parse_args()
@@ -119,7 +120,7 @@ def main():
     order = []
     if not args.rise_only:
         rng = random.Random(args.seed)
-        for k in range(1, ROUNDS + 1):
+        for k in range(1, args.rounds + 1):
             names = list(args.conds)
             rng.shuffle(names)
             order.append(names)
@@ -166,7 +167,7 @@ def main():
     sc = {"name": "rise_only" if args.rise_only else "box_control",
           "description": (("" if args.ctrl_only else f"温度上昇を長く見る(下段 {RISE_CORES} コア {RISE_LOAD} 秒、上段アイドル)")
                           + ("" if args.rise_only else
-                             f" + ファン制御の比較 {len(args.conds)} 方式 × {ROUNDS} 巡(順番 {order}、seed={args.seed}、"
+                             f" + ファン制御の比較 {len(args.conds)} 方式 × {args.rounds} 巡(順番 {order}、seed={args.seed}、"
                              f"負荷パターン {('台ごとのランダム(seed ' + str(args.random_load) + ')') if rload else pattern}{'+ 公開データの再生' if trace else ''}、Δ={args.delta:.0f} 秒、ON の段階 {args.stage}"
                              + (f"、ファンの指令の遅れ {args.fan_delay:.0f} 秒" if args.fan_delay > 0 else "") + ")")
                           + f"。ファンなし:{args.no_fan or 'なし'}。合計 {total / 3600:.1f} 時間(落ち着き待ちを除く)"),

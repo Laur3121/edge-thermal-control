@@ -1,0 +1,13 @@
+
+## scripts/control_params_open.json  先読み 30 秒、n = 1741、RMSE 1.93
+load      0    1    2    4  All
+host                           
+raspi1 -0.1  1.2  0.1  8.4  0.2
+raspi2 -0.2  0.7 -0.4  2.2  0.1
+raspi3 -0.6  0.2 -0.4  2.1 -0.2
+raspi4  1.1  2.0  2.1  3.3  1.8
+raspi5  3.2  2.9  NaN  NaN  3.1
+raspi6 -1.5  1.3 -1.4  NaN -1.2
+raspi7 -0.8  0.5 -0.9  5.6 -0.5
+raspi8  1.8  1.7  1.9  1.5  1.7
+All    -0.1  1.3 -0.0  2.0  0.8
