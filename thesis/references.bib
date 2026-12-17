@@ -14,7 +14,7 @@
 % Tangの論文の参考文献[18]にあります。
 @inproceedings{moore2005cool,
   author={Moore, Justin and Chase, Jeffrey and Ranganathan, Parthasarathy and Sharma, Ratnesh},
-  title={Making scheduling "cool": temperature-aware workload placement in data centers},
+  title={Making scheduling ``cool'': temperature-aware workload placement in data centers},
   booktitle={Proceedings of the 2005 USENIX Annual Technical Conference},
   pages={61--74},
   year={2005},
@@ -34,13 +34,12 @@
 % 4. 坂本さんのKBSE論文（確定版）
 @article{sakamoto2018kbse,
   author    = {坂本 竜 and 高橋 竜一 and 深澤 良彰},
-  title     = {仮想マシンのCPU使用率の負荷予測に対する安定度を用いた動的マージン設定手法},
-  journal   = {信学技報 (Technical Committee on Knowledge-Based Software Engineering)},
+  title     = {仮想マシンの{CPU}使用率の負荷予測に対する安定度を用いた動的マージン設定手法},
+  journal   = {電子情報通信学会技術研究報告（KBSE）},
   volume    = {117},
   number    = {465},
   pages     = {49--54},
-  year      = {2018},
-  month     = {2}
+  year      = {2018}
 }
 
 % 5. 負荷予測と不確かさの文脈で有名な論文 (Gmach 2007)
@@ -99,7 +98,7 @@
 
   author = {Ahmadi, Amirhossein and Abdelhafez, Hazem A. and Pattabiraman, Karthik and Ripeanu, Matei},
 
-  title = {EdgeEngine: A Thermal-Aware Optimization Framework for Edge Inference},
+  title = {{EdgeEngine}: A Thermal-Aware Optimization Framework for Edge Inference},
 
   booktitle = {Proceedings of the ACM/IEEE Symposium on Edge Computing (SEC)},
 
@@ -128,11 +127,8 @@
 @inproceedings{suzuki2026ipsj,
   author    = {鈴木 黎映 and 知念 賢一},
   title     = {空間熱干渉を考慮した状態推定に基づく動的熱マージン制御手法},
-  booktitle = {情報処理学会研究報告 システムソフトウェアとオペレーティング・システム(OS)},
-  volume    = {2026-OS-171},
-  number    = {3},
-  year      = {2026},
-  month     = {5}
+  booktitle = {情報処理学会研究報告 システムソフトウェアとオペレーティング・システム（OS）, Vol. 2026-OS-171, No. 3},
+  year      = {2026}
 }
 
 % データセンタの消費電力の内訳。本文で割合の数字を使う前に原文を確認する
@@ -153,19 +149,19 @@
   title   = {How to Evaluate Fan Life},
   journal = {Electronics Cooling},
   year    = {1996},
-  month   = {5},
+  month   = may,
   url     = {https://electronics-cooling.com/1996/05/how-to-evaluate-fan-life}
 }
 
 % Raspberry Pi の公式の白書。"Thermal throttling" の節に上限 85℃(2026-11-22 に本文を確認)
 @techreport{rpi2026cooling,
   author      = {{Raspberry Pi Ltd}},
-  title       = {Cooling a Raspberry Pi device},
+  title       = {Cooling a {Raspberry Pi} device},
   institution = {Raspberry Pi Ltd},
   type        = {White Paper},
   number      = {Release 3},
   year        = {2026},
-  month       = {2},
+  month       = feb,
   url         = {https://pip-assets.raspberrypi.com/categories/685-app-notes-guides-whitepapers/documents/RP-003608-WP-2-Cooling%20a%20Raspberry%20Pi%20device.pdf}
 }
 
@@ -173,9 +169,9 @@
   author      = {Banks, Andrew and Briggs, Ed and Borgendale, Ken and Gupta, Rahul},
   title       = {{MQTT} Version 5.0},
   institution = {OASIS},
-  type        = {OASIS Standard},
+  type        = {{OASIS} Standard},
   year        = {2019},
-  month       = {3},
+  month       = mar,
   url         = {https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html}
 }
 
@@ -191,12 +187,11 @@
 % サーバルームのラック吸気温度を状態空間モデル + 機械学習 + 熱収支で 30 分先予測(実測データ、95% 信頼区間)。PDF はレオが共有(11/22)
 @article{sasakura2020,
   author  = {笹倉 康佑 and 小松 正佳 and 青木 健 and 渡邊 剛},
-  title   = {機械学習モデルを活用したサーバルームにおける温度環境の管理手法に関する研究(第1報)ラック吸気温度の予測モデルに関する提案},
+  title   = {機械学習モデルを活用したサーバルームにおける温度環境の管理手法に関する研究（第1報）ラック吸気温度の予測モデルに関する提案},
   journal = {空気調和・衛生工学会論文集},
   volume  = {278},
   pages   = {1--8},
-  year    = {2020},
-  month   = {5}
+  year    = {2020}
 }
 
 % ===== 11/22 夜に追加(本文の 1〜2 ページ目を確認)=====
@@ -251,4 +246,12 @@
   title        = {Impact of Thermal Throttling on Long-Term Visual Inference in a {CPU}-based Edge Device},
   howpublished = {arXiv:2010.06291},
   year         = {2020}
+}
+
+@misc{alibaba2018trace,
+  author       = {{Alibaba Group}},
+  title        = {Alibaba Cluster Trace Program: cluster-trace-v2018},
+  howpublished = {\url{https://github.com/alibaba/clusterdata}},
+  note         = {2026 年 12 月 17 日閲覧},
+  year         = {2018}
 }

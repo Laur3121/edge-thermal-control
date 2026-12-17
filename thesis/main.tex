@@ -3,7 +3,17 @@
 % ビルド:thesis/ で latexmk main.tex → build/main.pdf
 \documentclass[uplatex,dvipdfmx,a4paper,11pt,report,openany]{jsbook}
 
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{lmodern}
+% 見出しと太字の中の英数字を、和文ゴシックに合う太いサンセリフにそろえる(12/17)
+\usepackage[scaled=0.92]{helvet}
+\renewcommand{\headfont}{\gtfamily\sffamily\bfseries}
+\renewcommand{\jsParagraphMark}{}
+\newcommand{\strongtext}[1]{{\headfont #1}}
 \usepackage{amsmath,amssymb,bm}
+\usepackage{array}
+\usepackage{cite} % [3, 2] を [2, 3] の順に並べる
 \usepackage{graphicx}
 \usepackage{booktabs}
 \usepackage{siunitx}
