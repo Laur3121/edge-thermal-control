@@ -1,0 +1,35 @@
+# experiments/20261217_honban_open2/open2_d0(8 台・2 巡)  記録の最大の途切れ 1.0 秒、ブロックに対する記録 最小 99.9%
+
+合計
+       duty  over80_s  max_temp  failsafe_s  switches  n
+cond                                                    
+pr0p5  30.6       0.0      79.9         0.0       151  8
+th75   27.6       0.0      79.4         0.0       113  8
+
+負荷ごと
+            duty  over80_s  max_temp  failsafe_s  switches  n
+load cond                                                    
+ランダム pr0p5  30.6       0.0      79.9         0.0       151  8
+     th75   27.6       0.0      79.4         0.0       113  8
+
+巡ごと
+             duty  over80_s
+cond  round                
+pr0p5 1      30.6       0.0
+th75  1      27.6       0.0
+
+主の判定(合計):しきい値 2 点がないので比は出さない
+  ランダム:しきい値 2 点がないので比は出さない
+参考(r5 を除く 7 台):しきい値 2 点がないので比は出さない
+
+台ごとの 80℃ 超え [秒]
+cond    pr0p5  th75
+host               
+raspi1    0.0   0.0
+raspi2    0.0   0.0
+raspi3    0.0   0.0
+raspi4    0.0   0.0
+raspi5    0.0   0.0
+raspi6    0.0   0.0
+raspi7    0.0   0.0
+raspi8    0.0   0.0
