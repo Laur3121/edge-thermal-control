@@ -1,0 +1,12 @@
+scripts/control_params_box5r.json を experiments/20261218_honban_box/ident(段階 ^hold[45])で確認。45 秒先、ファン OFF・負荷一定(1 コア以上)、n = 615
+        count  median
+host                 
+raspi1     27    1.39
+raspi2    109    0.52
+raspi3    101    3.70
+raspi4     15    1.70
+raspi5    113    1.72
+raspi6     88    2.17
+raspi7    120    1.47
+raspi8     42    2.56
+中央値 +1.65℃、RMSE 2.33℃ → 結果: NG(中央値 +1.65℃、raspi3 +3.70℃、raspi8 +2.56℃、raspi4 点が足りない)

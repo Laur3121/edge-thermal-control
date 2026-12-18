@@ -1,0 +1,10 @@
+scripts/control_params_box6.json を experiments/20261218_honban_box/ident の後半 40% で確認(30 秒先)
+  raspi1: 誤差 全体 1.25 ファン ON 1.48℃  OK
+  raspi2: 誤差 全体 0.99 ファン ON 0.84℃  OK
+  raspi3: 誤差 全体 0.91 ファン ON 0.84℃  OK
+  raspi4: 誤差 全体 1.19 ファン ON 1.13℃  OK
+  raspi5: 誤差 全体 1.18 ファン ON 0.94℃  OK
+  raspi6: 誤差 全体 1.15 ファン ON 1.08℃  OK
+  raspi7: 誤差 全体 0.96 ファン ON 1.17℃  OK
+  raspi8: 誤差 全体 1.11 ファン ON 1.19℃  OK
+結果: OK

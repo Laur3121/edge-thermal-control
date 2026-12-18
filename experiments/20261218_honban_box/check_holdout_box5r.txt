@@ -1,0 +1,10 @@
+scripts/control_params_box5r.json を experiments/20261218_honban_box/ident の後半 40% で確認(30 秒先)
+  raspi1: 誤差 全体 3.73 ファン ON 5.00℃  NG: ファン ON の誤差 5.00℃、全体の誤差 3.73℃
+  raspi2: 誤差 全体 1.05 ファン ON 0.97℃  OK
+  raspi3: 誤差 全体 2.68 ファン ON 3.17℃  OK
+  raspi4: 誤差 全体 2.31 ファン ON 2.92℃  OK
+  raspi5: 誤差 全体 1.18 ファン ON 0.94℃  OK
+  raspi6: 誤差 全体 1.53 ファン ON 1.82℃  OK
+  raspi7: 誤差 全体 1.69 ファン ON 1.71℃  OK
+  raspi8: 誤差 全体 2.60 ファン ON 0.97℃  OK
+結果: NG(実験を始めない)
