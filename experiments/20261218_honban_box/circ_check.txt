@@ -1,2 +1,3 @@
 ('turnOff:default', 1797543822.9809835, 1797543823.0417457, '100 success')
 {'version': 'V0.6', 'mode': 'direct', 'battery': 100, 'power': 'off', 'nightStatus': 'off', 'oscillation': 'off', 'verticalOscillation': 'off', 'chargingStatus': 'charging', 'fanSpeed': 50, 'deviceId': 'EC8A6A31DC28', 'deviceType': 'Battery Circulator Fan', 'hubDeviceId': 'FE63A7840755'}
+('turnOff:default', 1797603403.1434336, 1797603403.211772, '100 success')
